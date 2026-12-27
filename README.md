@@ -90,6 +90,12 @@ The mechanical structure was designed to provide a compact platform for integrat
 - Compact electronics arrangement.
 - Lightweight mechanical construction.
 - Design focused on pushing performance.
+  
+### Structural Frame
+- **Material:** Aluminium
+- **Profile:** L-shaped aluminium angle bar (L-profile)
+- **Dimensions:** 40 mm × 40 mm
+- **Application:** Main chassis frame and structural support
 
 ### Performance Specifications
 
